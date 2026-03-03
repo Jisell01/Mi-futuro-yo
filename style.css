@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+section {
+  padding: 40px 0;
+  margin: auto;
+  border-bottom: 1px solid #bbb6b6;
+  width: 80%;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: #222;
+  color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+}
+
+
+
+ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: #eee;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+
+<!-- para que la imagen sea responsive -->
+img {
+  max-width: 100%;
+}
